@@ -41,7 +41,7 @@ Everything runs locally on your GPU. No images or models are sent anywhere.
 Cinema 4D 2024, Python 3.10, about 12,6 GB free disk space.
 
 ## 0. Download and install automatically (optional)
-Go to `[Hunyuan3DGeneratorSetup.exe](https://github.com/yng47/HY3D4C4D/blob/main/Hunyuan3DGeneratorSetup.exe)` and download raw. 
+Go to [Hunyuan3DGeneratorSetup.exe](https://github.com/yng47/HY3D4C4D/blob/main/Hunyuan3DGeneratorSetup.exe) and download raw. 
 Simply launch the installer, there will be list of downloads provided.
 
 ## 1. Manual Install
