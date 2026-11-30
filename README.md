@@ -1,10 +1,11 @@
 # HY3D4C4D
-Hunyuan3D 2-1 for Cinema 4D (currently tested with c4d2024 only)
+Hunyuan3D 2-1 for Cinema 4D
 
 <img src="hunyuan_modified/preview/preview3.png">
 
-Cinema 4D 2024 plugin that generates geometry from an image with a local
+Cinema 4D plugin that generates geometry from an image with a local
 [Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) server.
+Tested with C4D2023, 2024. Expected to run on other versions as well.
 Not affiliated with Tencent. Hunyuan3D code and models are under Tencent's license.
 
 <p>
@@ -38,7 +39,7 @@ Not affiliated with Tencent. Hunyuan3D code and models are under Tencent's licen
 Everything runs locally on your GPU. No images or models are sent anywhere.
 
 **Requirements:** Windows, NVIDIA GPU (about 10 GB VRAM) CUDA support,
-Cinema 4D 2024, Python 3.10, about 12,6 GB free disk space.
+Cinema 4D, Python 3.10, about 12,6 GB free disk space.
 
 ## 0. Download and install automatically (optional)
 Go to [Hunyuan3DGeneratorSetup.exe](https://github.com/yng47/HY3D4C4D/blob/main/Hunyuan3DGeneratorSetup.exe) and download raw. 
